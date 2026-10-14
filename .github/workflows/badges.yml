@@ -1,0 +1,42 @@
+name: Generate Profile Badges
+
+on:
+  schedule:
+    - cron: "15 */6 * * *" # every 6 hours (keeps the views count fresh)
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/badges.yml"
+      - "scripts/badges.py"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: github-profile-metrics
+      cancel-in-progress: false
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Draw badges with live counts (followers, stars, profile views)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/badges.py profile-badges
+
+      - name: Publish badges to metrics/badges
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: metrics
+          publish_dir: ./profile-badges
+          keep_files: true
+          destination_dir: badges
+          commit_message: "Update profile badges [skip ci]"
