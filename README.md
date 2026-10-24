@@ -13,6 +13,16 @@
   </picture>
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/tienhung"><img width="13.8%" src="https://raw.githubusercontent.com/TienHwng/TienHwng/metrics/badges/linkedin.svg" alt="Connect on LinkedIn" /></a>&nbsp;
+  <img width="22.8%" src="https://raw.githubusercontent.com/TienHwng/TienHwng/metrics/badges/views.svg" alt="Profile views" />&nbsp;
+  <a href="https://github.com/TienHwng?tab=followers"><img width="20.7%" src="https://raw.githubusercontent.com/TienHwng/TienHwng/metrics/badges/followers.svg" alt="GitHub followers" /></a>&nbsp;
+  <a href="https://github.com/TienHwng?tab=repositories&amp;sort=stargazers"><img width="16.8%" src="https://raw.githubusercontent.com/TienHwng/TienHwng/metrics/badges/stars.svg" alt="Stars across my repositories" /></a>
+  <!-- Badge widths are percentages (sum 74%) so the row scales instead of wrapping. -->
+  <!-- Visit counter: each profile view bumps it; scripts/badges.py reads it into views.svg. -->
+  <img width="0" height="0" src="https://visitor-badge.laobi.icu/badge?page_id=TienHwng.TienHwng" alt="" />
+</p>
+
 ## About Me
 
 - Computer Engineering student at **[Ho Chi Minh City University of Technology](https://hcmut.edu.vn/)**
