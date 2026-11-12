@@ -27,7 +27,7 @@ jobs:
     steps:
       # Step 1: Checkout the repository
       - name: Checkout Repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
 
       # Step 2: Generate the snake animations
       - name: Generate GitHub Contributions Snake Animations
@@ -45,7 +45,7 @@ jobs:
 
       # Step 3: Deploy the generated files to the 'metrics' branch
       - name: Publish graphs to metrics/snake
-        uses: peaceiris/actions-gh-pages@v3
+        uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_branch: metrics
