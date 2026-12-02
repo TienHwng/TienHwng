@@ -10,6 +10,7 @@ on:
     paths:
       - ".github/workflows/skyline-3d.yml"
       - "conf/github-profile-3d-contrib.json"
+      - "scripts/lighten_3d.py"
 
 permissions:
   contents: write
@@ -32,6 +33,12 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: conf/github-profile-3d-contrib.json
+
+      # Same rainbow, one hue animation instead of ~1100 per-cube ones, so the
+      # graph doesn't make other animations on the profile (the snake) stutter.
+      - name: Lighten the rainbow animation
+        continue-on-error: true # if it ever fails, the original (heavier) SVGs still get published
+        run: python3 scripts/lighten_3d.py profile-3d-contrib/profile-light-rainbow.svg profile-3d-contrib/profile-night-rainbow.svg
 
       - name: Publish graphs to metrics/3d-contrib
         uses: peaceiris/actions-gh-pages@v4
