@@ -38,14 +38,13 @@ scripts for Unix and Windows, profile-based package sets (`core`, `dev`,
 
 ## Stack
 
-| Category | Items |
+| Category | Tools |
 | --- | --- |
-| **HDL & Verification** | Verilog, SystemVerilog, UVM, Tcl |
-| **Protocols** | AMBA APB / AHB / AXI, UART, I2C, SPI |
-| **Architecture** | RISC-V, ARM, FPGA |
-| **Languages** | C, C++, Python, Assembly, Bash |
-| **Embedded** | ESP32, STM32, Raspberry Pi, FreeRTOS |
-| **Tooling** | Linux, Git, Neovim, tmux, Make, CMake, LaTeX |
+| **HDL&nbsp;&amp;&nbsp;Verification** | <img src="https://custom-icon-badges.demolab.com/badge/Verilog-B2B7F8?style=for-the-badge&logo=cpu&logoSource=feather&logoColor=black" alt="Verilog" /> <img src="https://custom-icon-badges.demolab.com/badge/SystemVerilog-6B4FBB?style=for-the-badge&logo=cpu&logoSource=feather&logoColor=white" alt="SystemVerilog" /> <img src="https://custom-icon-badges.demolab.com/badge/UVM-003D79?style=for-the-badge&logo=cpu&logoSource=feather&logoColor=white" alt="UVM" /> |
+| **Protocols** | <img src="https://img.shields.io/badge/AMBA%20APB%20%2F%20AHB%20%2F%20AXI-0091BD?style=for-the-badge&logo=arm&logoColor=white" alt="AMBA APB / AHB / AXI" /> <img src="https://custom-icon-badges.demolab.com/badge/UART%20%2F%20I2C%20%2F%20SPI-475569?style=for-the-badge&logo=share-2&logoSource=feather&logoColor=white" alt="UART / I2C / SPI" /> |
+| **Architecture** | <img src="https://img.shields.io/badge/RISC--V-283272?style=for-the-badge&logo=riscv&logoColor=white" alt="RISC-V" /> <img src="https://img.shields.io/badge/ARM-0091BD?style=for-the-badge&logo=arm&logoColor=white" alt="ARM" /> |
+| **Languages** | <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" /> <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" /> <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" /> |
+| **Tools&nbsp;&amp;&nbsp;Scripting** | <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" /> <img src="./assets/badges/tcl-badge.svg" alt="Tcl" /> <img src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" /> <img src="https://img.shields.io/badge/Make-A42E2B?style=for-the-badge&logo=gnu&logoColor=white" alt="Make" /> <img src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white" alt="Git" /> |
 
 ## GitHub stats
 
