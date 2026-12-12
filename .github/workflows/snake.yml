@@ -20,8 +20,10 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    # One queue per workflow: a shared group keeps only one pending run, so a
+    # second workflow queuing up would cancel the first one's pending run.
     concurrency:
-      group: github-profile-metrics
+      group: metrics-${{ github.workflow }}
       cancel-in-progress: false
 
     steps:
@@ -45,6 +47,8 @@ jobs:
 
       # Step 3: Deploy the generated files to the 'metrics' branch
       - name: Publish graphs to metrics/snake
+        id: publish
+        continue-on-error: true
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
@@ -52,5 +56,21 @@ jobs:
           publish_dir: ./profile-snake-animation
           keep_files: true
           destination_dir: snake
-          # Optionally, you can set a custom commit message
+          commit_message: "Update snake animation [skip ci]"
+
+      # The workflows share the metrics branch; if another one pushed at the same
+      # moment, the push is rejected. Wait and publish again on the new tip.
+      - name: Retry publishing after a push race
+        if: steps.publish.outcome == 'failure'
+        run: sleep $((20 + RANDOM % 40))
+
+      - name: Publish graphs to metrics/snake (retry)
+        if: steps.publish.outcome == 'failure'
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: metrics
+          publish_dir: ./profile-snake-animation
+          keep_files: true
+          destination_dir: snake
           commit_message: "Update snake animation [skip ci]"

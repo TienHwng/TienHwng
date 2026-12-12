@@ -19,8 +19,10 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    # One queue per workflow: a shared group keeps only one pending run, so a
+    # second workflow queuing up would cancel the first one's pending run.
     concurrency:
-      group: github-profile-metrics
+      group: metrics-${{ github.workflow }}
       cancel-in-progress: false
 
     steps:
@@ -41,6 +43,25 @@ jobs:
         run: python3 scripts/lighten_3d.py profile-3d-contrib/profile-light-rainbow.svg profile-3d-contrib/profile-night-rainbow.svg
 
       - name: Publish graphs to metrics/3d-contrib
+        id: publish
+        continue-on-error: true
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: metrics
+          publish_dir: ./profile-3d-contrib
+          keep_files: true
+          destination_dir: 3d-contrib
+          commit_message: "Update 3D contribution graph [skip ci]"
+
+      # The workflows share the metrics branch; if another one pushed at the same
+      # moment, the push is rejected. Wait and publish again on the new tip.
+      - name: Retry publishing after a push race
+        if: steps.publish.outcome == 'failure'
+        run: sleep $((20 + RANDOM % 40))
+
+      - name: Publish graphs to metrics/3d-contrib (retry)
+        if: steps.publish.outcome == 'failure'
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
