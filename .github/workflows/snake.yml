@@ -41,7 +41,6 @@ jobs:
           outputs: |
             profile-snake-animation/github-snake.svg?color_snake=#0E5F6E&color_dots=#E6F6F6,#A6E6E4,#5CD2CE,#1FB5B2,#0F9693
             profile-snake-animation/github-snake-dark.svg?palette=github-dark&color_snake=#33E0DA&color_dots=#0D1117,#0C2A33,#0F6372,#13A2AA,#33E0DA
-            profile-snake-animation/ocean.gif?color_snake=orange&color_dots=#bfd6f6,#8dbdff,#64a1f4,#4b91f1,#3c7dd9
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 

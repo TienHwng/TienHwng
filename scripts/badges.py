@@ -56,11 +56,6 @@ ICONS = {
         '<path d="M7.9 7.2h2.4v1.05c.38-.7 1.2-1.25 2.35-1.25 1.85 0 2.65 1.15 2.65 3.2v4.4h-2.5v-3.9'
         'c0-1-.3-1.55-1.1-1.55-.85 0-1.3.6-1.3 1.6v3.85H7.9z" fill="{bg}"/>'
     ),
-    "email": (
-        '<rect x="1" y="3.2" width="16" height="11.6" rx="2.2" fill="none" stroke="#fff" stroke-width="1.8"/>'
-        '<path d="M2.4 4.8 9 9.8l6.6-5" fill="none" stroke="#fff" stroke-width="1.8" '
-        'stroke-linecap="round" stroke-linejoin="round"/>'
-    ),
     "followers": (
         '<circle cx="6.8" cy="5.4" r="3" fill="#fff"/>'
         '<path d="M1.2 15.6c0-3 2.5-5 5.6-5s5.6 2 5.6 5z" fill="#fff"/>'
@@ -102,13 +97,8 @@ def text(x: float, s: str, size: float, anchor: str = "start") -> str:
 CHIP = text_width("0000", FS - 1) + 18
 
 
-def pill_width(label: str, chip: bool) -> int:
-    x_label = PAD + ICON + GAP
-    lw = text_width(label, FS)
-    return round(x_label + lw + 10 + CHIP + 7 if chip else x_label + lw + PAD)
-
-
 def mix(a: str, b: str, t: float) -> str:
+    """Hex color a blended toward b by t (0 = a, 1 = b)."""
     ca = [int(a[i:i + 2], 16) for i in (1, 3, 5)]
     cb = [int(b[i:i + 2], 16) for i in (1, 3, 5)]
     return "#" + "".join(f"{round(x + (y - x) * t):02X}" for x, y in zip(ca, cb))
@@ -118,12 +108,14 @@ def pill(icon: str, label: str, count: str | None = None) -> str:
     """A rounded pill in the icon's tone: icon + label, plus a count chip when given."""
     x_label = PAD + ICON + GAP
     lw = text_width(label, FS)
+    width = x_label + lw + PAD
     chip = ""
     if count is not None:
         cx = x_label + lw + 10
+        width = cx + CHIP + 7
         chip = (f'<rect x="{cx:.1f}" y="7" width="{CHIP:.1f}" height="{H - 14}" rx="{(H - 14) / 2}" '
                 f'fill="#000" fill-opacity=".2"/>' + text(cx + CHIP / 2, count, FS - 1, "middle"))
-    width = pill_width(label, count is not None)
+    width = round(width)
 
     light, dark = TONES[icon]
     # Icon cut-outs take the gradient's color under the icon.

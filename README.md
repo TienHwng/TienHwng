@@ -55,22 +55,22 @@ scripts for Unix and Windows, profile-based package sets (`core`, `dev`,
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://github-stats-extended.vercel.app/api?username=TienHwng&amp;rank_icon=github&amp;custom_title=My%20GitHub%20Stats&amp;show_icons=true&amp;include_all_commits=true&amp;theme=vue-dark&amp;bg_color=0D1117&amp;border_color=30363D&amp;title_color=7DC6EE&amp;text_color=C9D1D9&amp;icon_color=7DC6EE&amp;ring_color=7DC6EE"
+      srcset="https://github-stats-extended.vercel.app/api?username=TienHwng&amp;rank_icon=github&amp;custom_title=My%20GitHub%20Stats&amp;show_icons=true&amp;include_all_commits=true&amp;theme=vue-dark&amp;bg_color=0D1117&amp;border_color=30363D&amp;title_color=4A9FF0&amp;text_color=C9D1D9&amp;icon_color=4A9FF0&amp;ring_color=4A9FF0"
     />
     <img
       width="48%"
-      src="https://github-stats-extended.vercel.app/api?username=TienHwng&amp;rank_icon=github&amp;custom_title=My%20GitHub%20Stats&amp;show_icons=true&amp;include_all_commits=true&amp;theme=vue&amp;bg_color=FFFFFF&amp;border_color=E4E2E2&amp;title_color=2389C2&amp;text_color=334155&amp;icon_color=4BA9DD&amp;ring_color=6CBAE5"
+      src="https://github-stats-extended.vercel.app/api?username=TienHwng&amp;rank_icon=github&amp;custom_title=My%20GitHub%20Stats&amp;show_icons=true&amp;include_all_commits=true&amp;theme=vue&amp;bg_color=FFFFFF&amp;border_color=E4E2E2&amp;title_color=135EA8&amp;text_color=334155&amp;icon_color=2479CC&amp;ring_color=3F8EDB"
       alt="Tien Hung's GitHub stats"
     />
   </picture>
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://streak-stats.demolab.com?user=TienHwng&amp;theme=vue-dark&amp;background=0D1117&amp;border=30363D&amp;stroke=30363D&amp;ring=7DC6EE&amp;fire=A3D8F4&amp;currStreakNum=7DC6EE&amp;sideNums=E6EDF3&amp;currStreakLabel=7DC6EE&amp;sideLabels=7DC6EE&amp;dates=8B949E&amp;timezone=Asia/Ho_Chi_Minh"
+      srcset="https://streak-stats.demolab.com?user=TienHwng&amp;theme=vue-dark&amp;background=0D1117&amp;border=30363D&amp;stroke=30363D&amp;ring=4A9FF0&amp;fire=7AB9F5&amp;currStreakNum=4A9FF0&amp;sideNums=E6EDF3&amp;currStreakLabel=4A9FF0&amp;sideLabels=4A9FF0&amp;dates=8B949E&amp;timezone=Asia/Ho_Chi_Minh"
     />
     <img
       width="50.75%"
-      src="https://streak-stats.demolab.com?user=TienHwng&amp;theme=vue&amp;background=FFFFFF&amp;border=E4E2E2&amp;stroke=E4E2E2&amp;ring=6CBAE5&amp;fire=4BA9DD&amp;currStreakNum=2389C2&amp;sideNums=334155&amp;currStreakLabel=2389C2&amp;sideLabels=2389C2&amp;dates=64748B&amp;timezone=Asia/Ho_Chi_Minh"
+      src="https://streak-stats.demolab.com?user=TienHwng&amp;theme=vue&amp;background=FFFFFF&amp;border=E4E2E2&amp;stroke=E4E2E2&amp;ring=3F8EDB&amp;fire=2479CC&amp;currStreakNum=135EA8&amp;sideNums=334155&amp;currStreakLabel=135EA8&amp;sideLabels=135EA8&amp;dates=64748B&amp;timezone=Asia/Ho_Chi_Minh"
       alt="Tien Hung's GitHub streak"
     />
   </picture>
