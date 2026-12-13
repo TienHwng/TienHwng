@@ -42,11 +42,11 @@ scripts for Unix and Windows, profile-based package sets (`core`, `dev`,
 
 | Category | Tools |
 | --- | --- |
-| **HDL&nbsp;&amp;&nbsp;Verification** | <img src="https://custom-icon-badges.demolab.com/badge/Verilog-B2B7F8?style=for-the-badge&logo=cpu&logoSource=feather&logoColor=black" alt="Verilog" /> <img src="https://custom-icon-badges.demolab.com/badge/SystemVerilog-6B4FBB?style=for-the-badge&logo=cpu&logoSource=feather&logoColor=white" alt="SystemVerilog" /> <img src="https://custom-icon-badges.demolab.com/badge/UVM-003D79?style=for-the-badge&logo=cpu&logoSource=feather&logoColor=white" alt="UVM" /> |
+| **HDL&nbsp;&amp;&nbsp;Verification** | <img src="https://custom-icon-badges.demolab.com/badge/Verilog-6B4FBB?style=for-the-badge&logo=cpu&logoSource=feather&logoColor=white" alt="Verilog" /> <img src="https://custom-icon-badges.demolab.com/badge/SystemVerilog-6B4FBB?style=for-the-badge&logo=cpu&logoSource=feather&logoColor=white" alt="SystemVerilog" /> <img src="https://custom-icon-badges.demolab.com/badge/UVM-6B4FBB?style=for-the-badge&logo=cpu&logoSource=feather&logoColor=white" alt="UVM" /> |
 | **Protocols** | <img src="https://img.shields.io/badge/AMBA%20APB%20%2F%20AHB%20%2F%20AXI-0091BD?style=for-the-badge&logo=arm&logoColor=white" alt="AMBA APB / AHB / AXI" /> <img src="https://custom-icon-badges.demolab.com/badge/UART%20%2F%20I2C%20%2F%20SPI-475569?style=for-the-badge&logo=share-2&logoSource=feather&logoColor=white" alt="UART / I2C / SPI" /> |
 | **Architecture** | <img src="https://img.shields.io/badge/RISC--V-283272?style=for-the-badge&logo=riscv&logoColor=white" alt="RISC-V" /> <img src="https://img.shields.io/badge/ARM-0091BD?style=for-the-badge&logo=arm&logoColor=white" alt="ARM" /> |
-| **Languages** | <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" /> <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" /> <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" /> |
-| **Tools&nbsp;&amp;&nbsp;Scripting** | <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" /> <img src="./assets/badges/tcl-badge.svg" alt="Tcl" /> <img src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" /> <img src="https://img.shields.io/badge/Make-A42E2B?style=for-the-badge&logo=gnu&logoColor=white" alt="Make" /> <img src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white" alt="Git" /> |
+| **Languages** | <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" /> <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" /> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" /> |
+| **Tools&nbsp;&amp;&nbsp;Scripting** | <img src="https://img.shields.io/badge/Linux-E8B10E?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" /> <img src="./assets/badges/tcl-badge.svg" alt="Tcl" /> <img src="https://img.shields.io/badge/Bash-475569?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" /> <img src="https://img.shields.io/badge/Make-A42E2B?style=for-the-badge&logo=gnu&logoColor=white" alt="Make" /> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /> |
 
 ## GitHub stats
 
@@ -54,22 +54,22 @@ scripts for Unix and Windows, profile-based package sets (`core`, `dev`,
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://github-stats-extended.vercel.app/api?username=TienHwng&amp;rank_icon=github&amp;custom_title=My%20GitHub%20Stats&amp;show_icons=true&amp;include_all_commits=true&amp;theme=vue-dark&amp;bg_color=0D1117&amp;border_color=30363D&amp;title_color=8CBCFA&amp;text_color=C9D1D9&amp;icon_color=86B8FA&amp;ring_color=86B8FA"
+      srcset="https://github-stats-extended.vercel.app/api?username=TienHwng&amp;rank_icon=github&amp;custom_title=My%20GitHub%20Stats&amp;show_icons=true&amp;include_all_commits=true&amp;theme=vue-dark&amp;bg_color=0D1117&amp;border_color=30363D&amp;title_color=7DC6EE&amp;text_color=C9D1D9&amp;icon_color=7DC6EE&amp;ring_color=7DC6EE"
     />
     <img
       width="48%"
-      src="https://github-stats-extended.vercel.app/api?username=TienHwng&amp;rank_icon=github&amp;custom_title=My%20GitHub%20Stats&amp;show_icons=true&amp;include_all_commits=true&amp;theme=vue&amp;bg_color=FFFFFF&amp;border_color=E4E2E2&amp;title_color=3A7BD5&amp;text_color=334155&amp;icon_color=5E9CEC&amp;ring_color=72A8F0"
+      src="https://github-stats-extended.vercel.app/api?username=TienHwng&amp;rank_icon=github&amp;custom_title=My%20GitHub%20Stats&amp;show_icons=true&amp;include_all_commits=true&amp;theme=vue&amp;bg_color=FFFFFF&amp;border_color=E4E2E2&amp;title_color=2389C2&amp;text_color=334155&amp;icon_color=4BA9DD&amp;ring_color=6CBAE5"
       alt="Tien Hung's GitHub stats"
     />
   </picture>
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://streak-stats.demolab.com?user=TienHwng&amp;theme=vue-dark&amp;background=0D1117&amp;border=30363D&amp;stroke=30363D&amp;ring=86B8FA&amp;fire=A8CDFC&amp;currStreakNum=8CBCFA&amp;sideNums=E6EDF3&amp;currStreakLabel=8CBCFA&amp;sideLabels=8CBCFA&amp;dates=8B949E&amp;timezone=Asia/Ho_Chi_Minh"
+      srcset="https://streak-stats.demolab.com?user=TienHwng&amp;theme=vue-dark&amp;background=0D1117&amp;border=30363D&amp;stroke=30363D&amp;ring=7DC6EE&amp;fire=A3D8F4&amp;currStreakNum=7DC6EE&amp;sideNums=E6EDF3&amp;currStreakLabel=7DC6EE&amp;sideLabels=7DC6EE&amp;dates=8B949E&amp;timezone=Asia/Ho_Chi_Minh"
     />
     <img
       width="50.75%"
-      src="https://streak-stats.demolab.com?user=TienHwng&amp;theme=vue&amp;background=FFFFFF&amp;border=E4E2E2&amp;stroke=E4E2E2&amp;ring=72A8F0&amp;fire=5E9CEC&amp;currStreakNum=3A7BD5&amp;sideNums=334155&amp;currStreakLabel=3A7BD5&amp;sideLabels=3A7BD5&amp;dates=64748B&amp;timezone=Asia/Ho_Chi_Minh"
+      src="https://streak-stats.demolab.com?user=TienHwng&amp;theme=vue&amp;background=FFFFFF&amp;border=E4E2E2&amp;stroke=E4E2E2&amp;ring=6CBAE5&amp;fire=4BA9DD&amp;currStreakNum=2389C2&amp;sideNums=334155&amp;currStreakLabel=2389C2&amp;sideLabels=2389C2&amp;dates=64748B&amp;timezone=Asia/Ho_Chi_Minh"
       alt="Tien Hung's GitHub streak"
     />
   </picture>

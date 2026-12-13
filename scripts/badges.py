@@ -7,9 +7,8 @@ Run by .github/workflows/badges.yml, which publishes the output to the
     python3 scripts/badges.py OUT_DIR            # fetch live counts from the GitHub API
     python3 scripts/badges.py OUT_DIR --offline  # placeholder counts, for previewing
 
-The four pills share one continuous blue gradient across the row: it starts at
-LinkedIn's brand blue and brightens toward sky blue, and each pill picks up
-exactly where the one to its left ends, so the row reads as a single band.
+Each pill has its own tone, a light-to-dark sweep of blue. LinkedIn keeps its
+flat brand blue; the stat pills are brighter so they carry the accent.
 
 Profile views come from a visitor counter that a hidden image in README.md
 bumps on every visit; this script only reads it (query_only), so it never
@@ -27,13 +26,15 @@ from pathlib import Path
 
 USER = "TienHwng"
 
-# The row's gradient runs from RAMP[0] at the left edge of the first pill to
-# RAMP[1] at the right edge of the last, split by each pill's width. Both ends
-# stay blue (hue ~210 -> ~201) and dark enough for white text.
-RAMP = ("#0A66C2", "#0A8FD6")
-# The pills in README order: (key, label, has a count chip).
-ROW = [("linkedin", "LinkedIn", False), ("views", "Profile views", True),
-       ("followers", "Followers", True), ("stars", "Stars", True)]
+# One tone per pill: (lighter, darker), drawn as a left-to-right shade.
+# LinkedIn keeps its flat brand blue; the others are vivid blue sweeps (hue
+# ~200-225, never green or purple) so each stands out without leaving blue.
+TONES = {
+    "linkedin": ("#0A66C2", "#0A66C2"),
+    "views": ("#3B82F6", "#1D4ED8"),
+    "followers": ("#38A3F1", "#1E5BB8"),
+    "stars": ("#0EA5E9", "#0369A1"),
+}
 COUNTER = f"https://visitor-badge.laobi.icu/badge?page_id={USER}.{USER}"
 # Views from before this counter existed; added to whatever the counter reads.
 VIEWS_BASE = 258
@@ -113,21 +114,8 @@ def mix(a: str, b: str, t: float) -> str:
     return "#" + "".join(f"{round(x + (y - x) * t):02X}" for x, y in zip(ca, cb))
 
 
-def tones() -> dict[str, tuple[str, str]]:
-    """Each pill's (left, right) slice of the row-wide RAMP, by width."""
-    widths = [pill_width(label, chip) for _, label, chip in ROW]
-    total, x, out = sum(widths), 0, {}
-    for (key, _, _), w in zip(ROW, widths):
-        out[key] = (mix(*RAMP, x / total), mix(*RAMP, (x + w) / total))
-        x += w
-    return out
-
-
-TONES = tones()
-
-
 def pill(icon: str, label: str, count: str | None = None) -> str:
-    """A rounded pill in its slice of the row gradient: icon + label, plus a count chip when given."""
+    """A rounded pill in the icon's tone: icon + label, plus a count chip when given."""
     x_label = PAD + ICON + GAP
     lw = text_width(label, FS)
     chip = ""
