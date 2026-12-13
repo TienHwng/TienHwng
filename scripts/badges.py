@@ -7,8 +7,9 @@ Run by .github/workflows/badges.yml, which publishes the output to the
     python3 scripts/badges.py OUT_DIR            # fetch live counts from the GitHub API
     python3 scripts/badges.py OUT_DIR --offline  # placeholder counts, for previewing
 
-Each pill has its own single tone (a light-to-dark shade of one hue), picked
-from the header palette. LinkedIn keeps its brand blue.
+The four pills share one continuous blue gradient across the row: it starts at
+LinkedIn's brand blue and brightens toward sky blue, and each pill picks up
+exactly where the one to its left ends, so the row reads as a single band.
 
 Profile views come from a visitor counter that a hidden image in README.md
 bumps on every visit; this script only reads it (query_only), so it never
@@ -26,13 +27,13 @@ from pathlib import Path
 
 USER = "TienHwng"
 
-# One tone per pill: (lighter, darker), drawn as a gentle left-to-right shade.
-TONES = {
-    "linkedin": ("#0A66C2", "#0A66C2"),
-    "views": ("#14B8A6", "#0F766E"),
-    "followers": ("#6366F1", "#4338CA"),
-    "stars": ("#0EA5E9", "#0369A1"),
-}
+# The row's gradient runs from RAMP[0] at the left edge of the first pill to
+# RAMP[1] at the right edge of the last, split by each pill's width. Both ends
+# stay blue (hue ~210 -> ~201) and dark enough for white text.
+RAMP = ("#0A66C2", "#0A8FD6")
+# The pills in README order: (key, label, has a count chip).
+ROW = [("linkedin", "LinkedIn", False), ("views", "Profile views", True),
+       ("followers", "Followers", True), ("stars", "Stars", True)]
 COUNTER = f"https://visitor-badge.laobi.icu/badge?page_id={USER}.{USER}"
 # Views from before this counter existed; added to whatever the counter reads.
 VIEWS_BASE = 258
@@ -95,23 +96,50 @@ def text(x: float, s: str, size: float, anchor: str = "start") -> str:
             f'textLength="{w:.1f}" lengthAdjust="spacingAndGlyphs">{escape(s)}</text>')
 
 
-def pill(icon: str, label: str, count: str | None = None) -> str:
-    """A rounded pill in the icon's tone: icon + label, plus a count chip when given."""
+# Fixed chip width (room for 4 characters, e.g. "9999" or "9.9k") so a
+# growing count never changes the pill's size or the README layout.
+CHIP = text_width("0000", FS - 1) + 18
+
+
+def pill_width(label: str, chip: bool) -> int:
     x_label = PAD + ICON + GAP
     lw = text_width(label, FS)
-    width = x_label + lw + PAD
+    return round(x_label + lw + 10 + CHIP + 7 if chip else x_label + lw + PAD)
+
+
+def mix(a: str, b: str, t: float) -> str:
+    ca = [int(a[i:i + 2], 16) for i in (1, 3, 5)]
+    cb = [int(b[i:i + 2], 16) for i in (1, 3, 5)]
+    return "#" + "".join(f"{round(x + (y - x) * t):02X}" for x, y in zip(ca, cb))
+
+
+def tones() -> dict[str, tuple[str, str]]:
+    """Each pill's (left, right) slice of the row-wide RAMP, by width."""
+    widths = [pill_width(label, chip) for _, label, chip in ROW]
+    total, x, out = sum(widths), 0, {}
+    for (key, _, _), w in zip(ROW, widths):
+        out[key] = (mix(*RAMP, x / total), mix(*RAMP, (x + w) / total))
+        x += w
+    return out
+
+
+TONES = tones()
+
+
+def pill(icon: str, label: str, count: str | None = None) -> str:
+    """A rounded pill in its slice of the row gradient: icon + label, plus a count chip when given."""
+    x_label = PAD + ICON + GAP
+    lw = text_width(label, FS)
     chip = ""
     if count is not None:
-        # Fixed chip width (room for 4 characters, e.g. "9999" or "9.9k") so a
-        # growing count never changes the pill's size or the README layout.
-        cw = text_width("0000", FS - 1) + 18
         cx = x_label + lw + 10
-        width = cx + cw + 7
-        chip = (f'<rect x="{cx:.1f}" y="7" width="{cw:.1f}" height="{H - 14}" rx="{(H - 14) / 2}" '
-                f'fill="#000" fill-opacity=".2"/>' + text(cx + cw / 2, count, FS - 1, "middle"))
-    width = round(width)
+        chip = (f'<rect x="{cx:.1f}" y="7" width="{CHIP:.1f}" height="{H - 14}" rx="{(H - 14) / 2}" '
+                f'fill="#000" fill-opacity=".2"/>' + text(cx + CHIP / 2, count, FS - 1, "middle"))
+    width = pill_width(label, count is not None)
 
     light, dark = TONES[icon]
+    # Icon cut-outs take the gradient's color under the icon.
+    cut = mix(light, dark, (PAD + ICON / 2) / width)
     title = f"{label}: {count}" if count is not None else label
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{H}" '
@@ -121,7 +149,7 @@ def pill(icon: str, label: str, count: str | None = None) -> str:
         f'<stop offset="0" stop-color="{light}"/><stop offset="1" stop-color="{dark}"/>'
         f'</linearGradient></defs>'
         f'<rect width="{width}" height="{H}" rx="{H / 2}" fill="url(#bg)"/>'
-        f'<g transform="translate({PAD} {(H - ICON) / 2})">{ICONS[icon].replace("{bg}", dark)}</g>'
+        f'<g transform="translate({PAD} {(H - ICON) / 2})">{ICONS[icon].replace("{bg}", cut)}</g>'
         f'{text(x_label, label, FS)}{chip}</svg>\n'
     )
 

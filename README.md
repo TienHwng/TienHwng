@@ -1,3 +1,5 @@
+<!-- Alternative all-blue header/footer gradient, matching the badges (not in use):
+     header color=0:0B2E59,55:0A4D94,100:0A66C2   footer color=0:0A66C2,45:0A4D94,100:0B2E59 -->
 <p align="center">
   <img
     src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:4338CA,50:0284C7,100:0D9488&amp;height=240&amp;section=header&amp;text=Tien%20Hung&amp;fontSize=50&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlign=50&amp;fontAlignY=34&amp;desc=Computer%20Engineering%20%40%20HCMUT%20%7C%20Digital%20IC%20Design%20and%20Verification&amp;descAlign=50&amp;descAlignY=52&amp;descSize=18"
@@ -8,8 +10,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=3200&amp;pause=1000&amp;color=16D6D2&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=50&amp;lines=Digital+IC+Design+%7C+Verification;Verilog+%7C+SystemVerilog+%7C+Tcl;RISC-V+%7C+Computer+Architecture+%7C+Embedded" />
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=3200&amp;pause=1000&amp;color=0E7490&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=50&amp;lines=Digital+IC+Design+%7C+Verification;Verilog+%7C+SystemVerilog+%7C+Tcl;RISC-V+%7C+Computer+Architecture+%7C+Embedded" width="100%" alt="Digital IC Design, Verification · Verilog, SystemVerilog, Tcl · RISC-V, Computer Architecture, Embedded" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=3200&amp;pause=1000&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=50&amp;lines=Digital+IC+Design+%7C+Verification;Verilog+%7C+SystemVerilog+%7C+Tcl;RISC-V+%7C+Computer+Architecture+%7C+Embedded" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=3200&amp;pause=1000&amp;color=0A66C2&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=50&amp;lines=Digital+IC+Design+%7C+Verification;Verilog+%7C+SystemVerilog+%7C+Tcl;RISC-V+%7C+Computer+Architecture+%7C+Embedded" width="100%" alt="Digital IC Design, Verification · Verilog, SystemVerilog, Tcl · RISC-V, Computer Architecture, Embedded" />
   </picture>
 </p>
 
@@ -52,22 +54,22 @@ scripts for Unix and Windows, profile-based package sets (`core`, `dev`,
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://github-stats-extended.vercel.app/api?username=TienHwng&amp;rank_icon=github&amp;custom_title=My%20GitHub%20Stats&amp;show_icons=true&amp;include_all_commits=true&amp;theme=vue-dark&amp;bg_color=0D1117&amp;border_color=30363D&amp;title_color=16D6D2&amp;text_color=EAFBFB&amp;icon_color=4FF6F0"
+      srcset="https://github-stats-extended.vercel.app/api?username=TienHwng&amp;rank_icon=github&amp;custom_title=My%20GitHub%20Stats&amp;show_icons=true&amp;include_all_commits=true&amp;theme=vue-dark&amp;bg_color=0D1117&amp;border_color=30363D&amp;title_color=8CBCFA&amp;text_color=C9D1D9&amp;icon_color=86B8FA&amp;ring_color=86B8FA"
     />
     <img
       width="48%"
-      src="https://github-stats-extended.vercel.app/api?username=TienHwng&amp;rank_icon=github&amp;custom_title=My%20GitHub%20Stats&amp;show_icons=true&amp;include_all_commits=true&amp;theme=vue&amp;bg_color=FFFFFF&amp;border_color=E4E2E2&amp;title_color=127487&amp;text_color=102B40&amp;icon_color=16B8C0"
+      src="https://github-stats-extended.vercel.app/api?username=TienHwng&amp;rank_icon=github&amp;custom_title=My%20GitHub%20Stats&amp;show_icons=true&amp;include_all_commits=true&amp;theme=vue&amp;bg_color=FFFFFF&amp;border_color=E4E2E2&amp;title_color=3A7BD5&amp;text_color=334155&amp;icon_color=5E9CEC&amp;ring_color=72A8F0"
       alt="Tien Hung's GitHub stats"
     />
   </picture>
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://streak-stats.demolab.com?user=TienHwng&amp;theme=vue-dark&amp;background=0D1117&amp;border=30363D&amp;stroke=30363D&amp;ring=16D6D2&amp;fire=4FF6F0&amp;currStreakNum=16D6D2&amp;sideNums=EAFBFB&amp;currStreakLabel=16D6D2&amp;sideLabels=16D6D2&amp;dates=A8DADD&amp;timezone=Asia/Ho_Chi_Minh"
+      srcset="https://streak-stats.demolab.com?user=TienHwng&amp;theme=vue-dark&amp;background=0D1117&amp;border=30363D&amp;stroke=30363D&amp;ring=86B8FA&amp;fire=A8CDFC&amp;currStreakNum=8CBCFA&amp;sideNums=E6EDF3&amp;currStreakLabel=8CBCFA&amp;sideLabels=8CBCFA&amp;dates=8B949E&amp;timezone=Asia/Ho_Chi_Minh"
     />
     <img
       width="50.75%"
-      src="https://streak-stats.demolab.com?user=TienHwng&amp;theme=vue&amp;background=FFFFFF&amp;border=E4E2E2&amp;stroke=E4E2E2&amp;ring=127487&amp;fire=16B8C0&amp;currStreakNum=127487&amp;sideNums=102B40&amp;currStreakLabel=127487&amp;sideLabels=127487&amp;dates=64748B&amp;timezone=Asia/Ho_Chi_Minh"
+      src="https://streak-stats.demolab.com?user=TienHwng&amp;theme=vue&amp;background=FFFFFF&amp;border=E4E2E2&amp;stroke=E4E2E2&amp;ring=72A8F0&amp;fire=5E9CEC&amp;currStreakNum=3A7BD5&amp;sideNums=334155&amp;currStreakLabel=3A7BD5&amp;sideLabels=3A7BD5&amp;dates=64748B&amp;timezone=Asia/Ho_Chi_Minh"
       alt="Tien Hung's GitHub streak"
     />
   </picture>
